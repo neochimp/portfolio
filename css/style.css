@@ -238,6 +238,14 @@ iframe {
   height: auto;
   border: none;
 }
+/* Website embeds */
+iframe.website-embed {
+  width: 100%;
+  max-width: 1200px;
+  height: 950px;
+  aspect-ratio: auto;
+  margin: 0;
+}
 
 .caption {
   text-align: center;
@@ -617,6 +625,11 @@ code.inline:has(a):hover {
 }
 
   .title {
+    width: 100%;
+  }
+
+  iframe.website-embed {
+    height: 1200px;
     width: 100%;
   }
 
