@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html>
-
 <head>
     <meta charset="utf-8">
     <title>Cameron Lee's Blog</title>
     <link rel="icon" href="/images/favicon.ico" type="image/x-icon">
     <meta name="author" content="Cameron Lee">
-    <meta name="description" content="Cameron's Blogpost">
+    <meta property="og:title" content="Cameron Lee's Blog">
+    <meta property="og:description" content="Blog Title">
+    <meta property="og:image" content="https://cameron-lee.com/images/me.jpg">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Cascadia Code">
@@ -14,57 +15,83 @@
     <script src="/js/script.js"></script>
 </head>
 
-<header>
-    <div id="top-line"></div>
-    <dddiv id="nav-container">
-    <div id="logo">[CAM]</div>
-    <!-- Hidden dropdown menu shown on small screens -->
-    <div id="mobileMenu">
-        <ul>
-            <li><a href="/index.html">HOME</a></li>
-            <li><a href="/projects.html">PROJECTS</a></li>
-            <li><a href="/blog.html" style="color:white;">BLOG</a></li>
-            <li><a href="/about.html">ABOUT</a></li>
-            <li><a href="/contact.html">CONTACT</a></li>
-        </ul>
-    </div>
-    <ul id="navbar">
-        <div id="menuBtn" class="animatedico" onclick="menuIconAnim(this)">
-            <div class="ln1"></div>
-            <div class="ln2"></div>
-            <div class="ln3"></div>
+<body> 
+    <header>
+        <div id="top-line"></div>
+        <div id="nav-container">
+            <div id="logo">[CAM]</div>
+            <!-- Hidden dropdown menu shown on small screens -->
+            <div id="mobileMenu">
+                <ul>
+                    <li><a href="/index.html">HOME</a></li>
+                    <li><a href="/projects.html">PROJECTS</a></li>
+                    <li><a href="/blog.html" style="color:white;">BLOG</a></li>
+                    <li><a href="/about.html">ABOUT</a></li>
+                    <li><a href="/contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <ul id="navbar">
+                <div id="menuBtn" class="animatedico" onclick="menuIconAnim(this)">
+                    <div class="ln1"></div>
+                    <div class="ln2"></div>
+                    <div class="ln3"></div>
+                </div>
+                <li><a href="/index.html">HOME</a></li>
+                <li>/</li>
+                <li><a href="/projects.html">PROJECTS</a></li>
+                <li>/</li>
+                <li><a href="/blog.html" style="color:white;">BLOG</a></li>
+                <li>/</li>
+                <li><a href="/about.html">ABOUT</a></li>
+                <li>/</li>
+                <li><a href="/contact.html">CONTACT</a></li>
+            </ul>
         </div>
-        <li><a href="/index.html">HOME</a></li>
-        <li>/</li>
-        <li><a href="/projects.html">PROJECTS</a></li>
-        <li>/</li>
-        <li><a href="/blog.html" style="color:white;">BLOG</a></li>
-        <li>/</li>
-        <li><a href="/about.html">ABOUT</a></li>
-        <li>/</li>
-        <li><a href="/contact.html">CONTACT</a></li>
-    </ul>
-</header>
+    </header>
 
-<body>
     <div class="main">
         <div class="textbox">
-        <div class="title">Template</div>
-        <div class="description">Blog template file</div>
-        <div class="author">Cameron Lee, xx/xx/xxxx - xx:xxam</div>
+            <div class="title">Template</div>
+            <div class="description">Blog template file</div>
+            <div class="author">Cameron Lee, xx/xx/xxxx - xx:xxam</div>
 
-        <div class="subtitle">Preface</div><br>
-        <div class="text it cent">
-            This file serves as a template for the blog posts
-        </div>
-        <div class="subtitle">Section 1</div>
-        <div class="text">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ac orci eget tortor dapibus suscipit. Etiam maximus iaculis faucibus. In non sem vel massa dictum malesuada. Nulla egestas vitae lorem eu fermentum. Suspendisse at risus placerat, varius felis at, pulvinar dui. Nullam nec augue leo. Proin tristique vestibulum justo sit amet aliquam. Sed consectetur facilisis molestie. Proin lectus velit, mattis in pharetra vitae, gravida non nunc. Aliquam cursus lectus in luctus posuere. In vitae rhoncus purus. Phasellus egestas scelerisque sodales. 
-        </div>
+            <div class="subtitle">Preface</div><br>
+            <div class="text it cent">
 
-        <div class="tag">
-            --<br/>
-            Until next time, cheers~
+                This file serves as a template for the blog posts
+            </div>
+            <div class="subtitle">Section 1</div>
+            <div class="text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ac orci eget tortor dapibus suscipit. Etiam maximus iaculis faucibus. In non sem vel massa dictum malesuada. Nulla egestas vitae lorem eu fermentum. Suspendisse at risus placerat, varius felis at, pulvinar dui. Nullam nec augue leo. Proin tristique vestibulum justo sit amet aliquam. Sed consectetur facilisis molestie. Proin lectus velit, mattis in pharetra vitae, gravida non nunc. Aliquam cursus lectus in luctus posuere. In vitae rhoncus purus. Phasellus egestas scelerisque sodales. 
+            </div>
+
+            <img src="/images/blog/robots-reimagined/cover.jpg"/>
+            <div class="caption">Example image and caption</div>
+            
+            <iframe src="https://www.youtube.com/embed/7Dh1PDpJkJs"></iframe>
+            <div class="caption">Example of a youtube embed. Don't forget /embed/ in URL</div>
+            
+            <a href="https://www.cameron-lee.com/">This is a clickable url</a>
+
+            <div class="code-block" data-lang="Terminal">
+                <div class="code-header">
+                    <span class="code-lang">Terminal</span>
+                </div>
+                <pre class="code-body"><code>
+$ echo "this is a block of code"
+this is a block of code
+$ sudo rm -rf
+            </code></pre>
+            </div>
+
+            and this is how to do <code class="inline">inline code</code>.
+            <br>
+
+            <div class="tag">
+                --<br>
+                Until next time, cheers~
+            </div>
         </div>
     </div>
 </body>
+</html>
