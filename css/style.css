@@ -629,7 +629,7 @@ code.inline:has(a):hover {
   }
 
   iframe.website-embed {
-    height: 1200px;
+    height: 90vh;
     width: 100%;
   }
 
